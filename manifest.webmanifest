@@ -1,0 +1,9 @@
+{
+  "name": "Português com Metin",
+  "short_name": "Português",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#edf2f1",
+  "theme_color": "#edf2f1",
+  "icons": []
+}
